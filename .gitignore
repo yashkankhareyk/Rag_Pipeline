@@ -1,0 +1,75 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+
+# =========================
+# Model / ML artifacts
+# =========================
+.model_cache/
+db/
+
+# =========================
+# Data & documents (usually not committed)
+# =========================
+data/*.pdf
+data/*.csv
+data/*.xlsx
+data/*.parquet
+
+# If you want to keep the folder but not contents
+data/**/*
+!data/.gitkeep
+
+# =========================
+# Reports & evaluations
+# =========================
+giskard_reports/
+reports_test/
+
+# =========================
+# Logs & temp files
+# =========================
+*.log
+*.tmp
+*.bak
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+.history/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Test / cache outputs
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
